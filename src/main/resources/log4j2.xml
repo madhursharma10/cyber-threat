@@ -1,0 +1,27 @@
+<Configuration status="WARN">
+    <Appenders>
+        <!-- Console logging -->
+        <Console name="Console" target="SYSTEM_OUT">
+            <PatternLayout pattern="%d [%t] %-5level: %msg%n"/>
+        </Console>
+
+        <!-- File logging -->
+        <RollingFile name="FileLogger"
+                     fileName="/home/ubuntu/cyber-threat-monitoring-system/logs/ctms.log"
+                     filePattern="/home/ubuntu/cyber-threat-monitoring-system/logs/ctms-%d{yyyy-MM-dd}.log.gz">
+            <PatternLayout pattern="%d [%t] %-5level: %msg%n"/>
+            <Policies>
+                <TimeBasedTriggeringPolicy/>
+                <SizeBasedTriggeringPolicy size="10MB"/>
+            </Policies>
+        </RollingFile>
+    </Appenders>
+
+    <Loggers>
+        <Root level="info">
+            <AppenderRef ref="Console"/>
+            <AppenderRef ref="FileLogger"/>
+        </Root>
+    </Loggers>
+</Configuration>
+

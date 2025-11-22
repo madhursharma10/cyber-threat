@@ -1,0 +1,100 @@
+2025-10-16 03:43:58,159 [FileMonitorThread] INFO : FileMonitor: FileMonitor detected ENTRY_DELETE on file: guris
+2025-10-16 03:43:58,217 [FileMonitorThread] INFO : SNSAlert: Alert sent successfully (MessageId: bd4cfd82-3ac9-568a-9b43-9ce856f7a5f7)
+2025-10-16 03:43:58,217 [FileMonitorThread] INFO : FileMonitor: FileMonitor detected ENTRY_DELETE on file: magfdh
+2025-10-16 03:43:58,261 [FileMonitorThread] INFO : SNSAlert: Alert sent successfully (MessageId: 27e00a5f-18af-5f12-9b09-6b3574911413)
+2025-10-16 04:59:25,749 [FileMonitorThread] INFO : FileMonitor: FileMonitor detected ENTRY_CREATE on file: guri
+2025-10-16 04:59:25,804 [FileMonitorThread] INFO : SNSAlert: Alert sent successfully (MessageId: d37c59e4-5d79-5d14-9975-388e2094ea31)
+2025-10-16 04:59:25,804 [FileMonitorThread] INFO : FileMonitor: FileMonitor detected ENTRY_MODIFY on file: guri
+2025-10-16 04:59:25,850 [FileMonitorThread] INFO : SNSAlert: Alert sent successfully (MessageId: 0757ff1c-c67a-530d-8ccd-9e76bb978216)
+2025-10-16 05:02:04,991 [FileMonitorThread] INFO : FileMonitor: FileMonitor detected ENTRY_CREATE on file: aew
+2025-10-16 05:02:05,040 [FileMonitorThread] INFO : SNSAlert: Alert sent successfully (MessageId: 619564d2-2528-5e9c-aba1-05b85ba5a67e)
+2025-10-16 05:02:05,040 [FileMonitorThread] INFO : FileMonitor: FileMonitor detected ENTRY_MODIFY on file: aew
+2025-10-16 05:02:05,083 [FileMonitorThread] INFO : SNSAlert: Alert sent successfully (MessageId: a965fb62-4477-5699-a4ac-9a083afa1a7b)
+2025-10-16 05:04:02,243 [FileMonitorThread] INFO : FileMonitor: FileMonitor detected ENTRY_CREATE on file: madhur
+2025-10-16 05:04:02,292 [FileMonitorThread] INFO : SNSAlert: Alert sent successfully (MessageId: 88c94321-d1f6-53b8-92ea-224baef4743b)
+2025-10-16 05:04:02,292 [FileMonitorThread] INFO : FileMonitor: FileMonitor detected ENTRY_MODIFY on file: madhur
+2025-10-16 05:04:02,329 [FileMonitorThread] INFO : SNSAlert: Alert sent successfully (MessageId: c6984058-65ee-5230-9c6a-21321aecca0d)
+2025-10-16 05:07:18,613 [FileMonitorThread] INFO : FileMonitor: FileMonitor detected ENTRY_CREATE on file: hyy
+2025-10-16 05:07:18,660 [FileMonitorThread] INFO : SNSAlert: Alert sent successfully (MessageId: a920191b-d66e-55d3-be97-7871a9a88376)
+2025-10-16 05:07:18,660 [FileMonitorThread] INFO : FileMonitor: FileMonitor detected ENTRY_MODIFY on file: hyy
+2025-10-16 05:07:18,698 [FileMonitorThread] INFO : SNSAlert: Alert sent successfully (MessageId: 2961b087-93e6-5a1f-b87c-d1edec20f821)
+2025-10-16 05:10:32,142 [FileMonitorThread] INFO : FileMonitor: FileMonitor detected ENTRY_CREATE on file: hlo
+2025-10-16 05:10:32,192 [FileMonitorThread] INFO : SNSAlert: Alert sent successfully (MessageId: 83ef0837-aef9-57ba-9954-695d2e71e5bf)
+2025-10-16 05:10:32,193 [FileMonitorThread] INFO : FileMonitor: FileMonitor detected ENTRY_MODIFY on file: hlo
+2025-10-16 05:10:32,233 [FileMonitorThread] INFO : SNSAlert: Alert sent successfully (MessageId: 5cd9dc3d-0d86-5c95-8b28-bd578d0ede96)
+2025-10-16 05:13:34,338 [FileMonitorThread] INFO : FileMonitor: FileMonitor detected ENTRY_CREATE on file: hy
+2025-10-16 05:13:34,393 [FileMonitorThread] INFO : SNSAlert: Alert sent successfully (MessageId: 602f5ab4-8983-50ff-be7f-3bde08bd44e4)
+2025-10-16 05:13:34,394 [FileMonitorThread] INFO : FileMonitor: FileMonitor detected ENTRY_MODIFY on file: hy
+2025-10-16 05:13:34,428 [FileMonitorThread] INFO : SNSAlert: Alert sent successfully (MessageId: 0dda672f-3cc9-53a4-86c8-0645bdf7744c)
+2025-10-16 05:19:25,188 [FileMonitorThread] INFO : FileMonitor: FileMonitor detected ENTRY_CREATE on file: ha
+2025-10-16 05:19:25,240 [FileMonitorThread] INFO : SNSAlert: Alert sent successfully (MessageId: aab99558-1eb0-59ad-be76-f4329c2d420b)
+2025-10-16 05:19:25,240 [FileMonitorThread] INFO : FileMonitor: FileMonitor detected ENTRY_MODIFY on file: ha
+2025-10-16 05:19:25,281 [FileMonitorThread] INFO : SNSAlert: Alert sent successfully (MessageId: 03ecd64b-6de8-5a0e-a0ca-b721ef75f991)
+2025-10-16 05:35:15,629 [FileMonitorThread] INFO : FileMonitor: FileMonitor detected ENTRY_CREATE on file: as
+2025-10-16 05:35:15,683 [FileMonitorThread] INFO : SNSAlert: Alert sent successfully (MessageId: 967a2dfe-0824-574a-97f6-4c948e77f470)
+2025-10-16 05:35:15,683 [FileMonitorThread] INFO : FileMonitor: FileMonitor detected ENTRY_MODIFY on file: as
+2025-10-16 05:35:15,716 [FileMonitorThread] INFO : SNSAlert: Alert sent successfully (MessageId: da767725-4c46-53b2-8881-164fca1511d5)
+2025-10-16 05:38:06,109 [FileMonitorThread] INFO : FileMonitor: FileMonitor detected ENTRY_CREATE on file: bhavya
+2025-10-16 05:38:06,157 [FileMonitorThread] INFO : SNSAlert: Alert sent successfully (MessageId: 2f124a3b-c3df-5a1c-a305-2b5145213f42)
+2025-10-16 05:38:06,157 [FileMonitorThread] INFO : FileMonitor: FileMonitor detected ENTRY_MODIFY on file: bhavya
+2025-10-16 05:38:06,201 [FileMonitorThread] INFO : SNSAlert: Alert sent successfully (MessageId: ee0ba377-f967-5e9a-ad2d-c21d7f990459)
+2025-10-16 05:39:43,040 [FileMonitorThread] INFO : FileMonitor: FileMonitor detected ENTRY_CREATE on file: vipra
+2025-10-16 05:39:43,085 [FileMonitorThread] INFO : SNSAlert: Alert sent successfully (MessageId: 1d0c57b8-bfff-5091-a58b-36d238a013b2)
+2025-10-16 05:39:43,085 [FileMonitorThread] INFO : FileMonitor: FileMonitor detected ENTRY_MODIFY on file: vipra
+2025-10-16 05:39:43,116 [FileMonitorThread] INFO : SNSAlert: Alert sent successfully (MessageId: 86635a2a-36d8-5de3-bea8-3b40b1877d81)
+2025-10-16 05:50:15,948 [FileMonitorThread] INFO : FileMonitor: FileMonitor detected ENTRY_DELETE on file: aew
+2025-10-16 05:50:15,997 [FileMonitorThread] INFO : SNSAlert: Alert sent successfully (MessageId: 662faf6c-50bb-594d-98b0-ce06d96c3424)
+2025-10-16 05:50:15,997 [FileMonitorThread] INFO : FileMonitor: FileMonitor detected ENTRY_DELETE on file: ajay
+2025-10-16 05:50:16,033 [FileMonitorThread] INFO : SNSAlert: Alert sent successfully (MessageId: 8d135500-c0dd-5ad8-a0ed-346a4905531b)
+2025-10-16 05:50:16,033 [FileMonitorThread] INFO : FileMonitor: FileMonitor detected ENTRY_DELETE on file: as
+2025-10-16 05:50:16,071 [FileMonitorThread] INFO : SNSAlert: Alert sent successfully (MessageId: 05acf9aa-fde5-574b-8ade-98c0743d6128)
+2025-10-16 05:50:16,071 [FileMonitorThread] INFO : FileMonitor: FileMonitor detected ENTRY_DELETE on file: bhavya
+2025-10-16 05:50:16,106 [FileMonitorThread] INFO : SNSAlert: Alert sent successfully (MessageId: c1867027-c06f-5665-b791-114d49b735a3)
+2025-10-16 05:50:16,107 [FileMonitorThread] INFO : FileMonitor: FileMonitor detected ENTRY_DELETE on file: chiraagooo
+2025-10-16 05:50:16,142 [FileMonitorThread] INFO : SNSAlert: Alert sent successfully (MessageId: 9a525e72-2f06-5282-9ccd-3f18a6de5443)
+2025-10-16 05:55:22,128 [FileMonitorThread] INFO : FileMonitor: FileMonitor detected ENTRY_CREATE on file: lakshay
+2025-10-16 05:55:22,183 [FileMonitorThread] INFO : SNSAlert: Alert sent successfully (MessageId: 694e31ee-d0f0-5d59-bd7f-50845bfaf206)
+2025-10-16 05:55:22,183 [FileMonitorThread] INFO : FileMonitor: FileMonitor detected ENTRY_MODIFY on file: lakshay
+2025-10-16 05:55:22,226 [FileMonitorThread] INFO : SNSAlert: Alert sent successfully (MessageId: 24f065b5-4e9a-51d7-b723-04dfc590f955)
+2025-10-16 06:03:24,143 [FileMonitorThread] INFO : FileMonitor: FileMonitor detected ENTRY_CREATE on file: deepti
+2025-10-16 06:03:24,196 [FileMonitorThread] INFO : SNSAlert: Alert sent successfully (MessageId: fc172d91-dc4a-5c00-af80-4cfb50a61bc1)
+2025-10-16 06:03:24,197 [FileMonitorThread] INFO : FileMonitor: FileMonitor detected ENTRY_MODIFY on file: deepti
+2025-10-16 06:03:24,229 [FileMonitorThread] INFO : SNSAlert: Alert sent successfully (MessageId: dc27c4c4-a4be-559c-9bc6-a5ae2852cc1c)
+2025-10-16 06:07:33,069 [FileMonitorThread] INFO : FileMonitor: FileMonitor detected ENTRY_CREATE on file: kanika
+2025-10-16 06:07:33,116 [FileMonitorThread] INFO : SNSAlert: Alert sent successfully (MessageId: 6ec41881-054e-5d6e-9ed3-79eb88ab8e2f)
+2025-10-16 06:07:33,117 [FileMonitorThread] INFO : FileMonitor: FileMonitor detected ENTRY_MODIFY on file: kanika
+2025-10-16 06:07:33,157 [FileMonitorThread] INFO : SNSAlert: Alert sent successfully (MessageId: d0dfd8d8-e219-506e-bc4c-b9b26ffcffe6)
+2025-10-16 06:16:05,464 [FileMonitorThread] INFO : FileMonitor: FileMonitor detected ENTRY_DELETE on file: aws
+2025-10-16 06:16:05,520 [FileMonitorThread] INFO : SNSAlert: Alert sent successfully (MessageId: 261c8a83-6a4f-5a6b-9ef4-ebe9e5aa1beb)
+2025-10-16 06:16:05,520 [FileMonitorThread] INFO : FileMonitor: FileMonitor detected ENTRY_DELETE on file: deepti
+2025-10-16 06:16:05,555 [FileMonitorThread] INFO : SNSAlert: Alert sent successfully (MessageId: b3b0c3be-97f0-5b2d-8660-a2d41815634f)
+2025-10-16 06:16:05,555 [FileMonitorThread] INFO : FileMonitor: FileMonitor detected ENTRY_DELETE on file: guri
+2025-10-16 06:16:05,595 [FileMonitorThread] INFO : SNSAlert: Alert sent successfully (MessageId: 0273c0ef-e2e2-5e07-a36d-a1856d073c84)
+2025-10-16 06:16:05,595 [FileMonitorThread] INFO : FileMonitor: FileMonitor detected ENTRY_DELETE on file: ha
+2025-10-16 06:16:05,635 [FileMonitorThread] INFO : SNSAlert: Alert sent successfully (MessageId: a2e1976e-df43-5897-9251-f60450a64093)
+2025-10-16 06:16:05,635 [FileMonitorThread] INFO : FileMonitor: FileMonitor detected ENTRY_DELETE on file: hy
+2025-10-16 06:16:05,673 [FileMonitorThread] INFO : SNSAlert: Alert sent successfully (MessageId: d572048e-7500-5a7d-921b-65e4fae5a75d)
+2025-10-16 06:16:05,673 [FileMonitorThread] INFO : FileMonitor: FileMonitor detected ENTRY_DELETE on file: kanika
+2025-10-16 06:16:05,715 [FileMonitorThread] INFO : SNSAlert: Alert sent successfully (MessageId: a8ac00c3-167f-5f32-b6a3-61a9999a80af)
+2025-10-16 06:16:05,715 [FileMonitorThread] INFO : FileMonitor: FileMonitor detected ENTRY_DELETE on file: lakshay
+2025-10-16 06:16:05,755 [FileMonitorThread] INFO : SNSAlert: Alert sent successfully (MessageId: fdc38ba6-72e1-5825-8516-eaccfd041c61)
+2025-10-16 06:23:32,450 [FileMonitorThread] INFO : FileMonitor: FileMonitor detected ENTRY_CREATE on file: parth
+2025-10-16 06:23:32,504 [FileMonitorThread] INFO : SNSAlert: Alert sent successfully (MessageId: 70843dbd-1c2c-5a66-b408-5cd78d885e60)
+2025-10-16 06:23:32,504 [FileMonitorThread] INFO : FileMonitor: FileMonitor detected ENTRY_MODIFY on file: parth
+2025-10-16 06:23:32,539 [FileMonitorThread] INFO : SNSAlert: Alert sent successfully (MessageId: 1695fb98-1c8b-5766-a8e8-9af28d2f2c9b)
+2025-10-16 06:34:06,312 [FileMonitorThread] INFO : FileMonitor: FileMonitor detected ENTRY_CREATE on file: rahul
+2025-10-16 06:34:06,375 [FileMonitorThread] INFO : SNSAlert: Alert sent successfully (MessageId: 24eebd2a-bb6c-595a-b947-dc402f72cac5)
+2025-10-16 06:34:06,375 [FileMonitorThread] INFO : FileMonitor: FileMonitor detected ENTRY_MODIFY on file: rahul
+2025-10-16 06:34:06,411 [FileMonitorThread] INFO : SNSAlert: Alert sent successfully (MessageId: c2ad49ad-6daf-5108-995b-28c7f9b1188f)
+2025-10-16 06:38:31,187 [FileMonitorThread] INFO : FileMonitor: FileMonitor detected ENTRY_CREATE on file: sanjana
+2025-10-16 06:38:31,242 [FileMonitorThread] INFO : SNSAlert: Alert sent successfully (MessageId: acf61bfd-81e6-52fd-ba7d-7a9714c100a1)
+2025-10-16 06:38:31,242 [FileMonitorThread] INFO : FileMonitor: FileMonitor detected ENTRY_MODIFY on file: sanjana
+2025-10-16 06:38:31,274 [FileMonitorThread] INFO : SNSAlert: Alert sent successfully (MessageId: 5af9f1aa-fed0-5731-904b-90c06bf708b0)
+2025-10-16 06:43:53,054 [FileMonitorThread] INFO : FileMonitor: FileMonitor detected ENTRY_CREATE on file: vaibhav
+2025-10-16 06:43:53,105 [FileMonitorThread] INFO : SNSAlert: Alert sent successfully (MessageId: 712263fe-f372-5760-854a-0294651b9103)
+2025-10-16 06:43:53,105 [FileMonitorThread] INFO : FileMonitor: FileMonitor detected ENTRY_MODIFY on file: vaibhav
+2025-10-16 06:43:53,142 [FileMonitorThread] INFO : SNSAlert: Alert sent successfully (MessageId: 646fc56f-1ec1-5c09-b7ba-a40588a84595)
+2025-10-16 06:44:50,887 [FileMonitorThread] INFO : FileMonitor: FileMonitor detected ENTRY_CREATE on file: harsh
+2025-10-16 06:44:50,926 [FileMonitorThread] INFO : SNSAlert: Alert sent successfully (MessageId: 51f082d7-197a-585b-be6e-e3bd8fd87766)
+2025-10-16 06:44:50,926 [FileMonitorThread] INFO : FileMonitor: FileMonitor detected ENTRY_MODIFY on file: harsh
+2025-10-16 06:44:50,970 [FileMonitorThread] INFO : SNSAlert: Alert sent successfully (MessageId: a42e507a-3a35-5a7b-bf9d-3110ac973bde)
